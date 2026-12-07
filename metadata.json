@@ -1,0 +1,6 @@
+{
+  "name": "ApexTex",
+  "description": "Unity game APK texture scanner, PNG extractor, texture replacer, and APK rebuilder by ApexMods with customizable crimson-black theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

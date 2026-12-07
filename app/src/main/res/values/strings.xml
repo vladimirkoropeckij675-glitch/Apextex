@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">ApexTex</string>
+    <string name="brand_author">by ApexMods</string>
+    <string name="brand_tagline">Unity Texture Modding Studio</string>
+
+    <!-- Actions -->
+    <string name="action_load_apk">Load Unity Game</string>
+    <string name="action_load_another">Load Game</string>
+    <string name="action_export_all">Export All PNGs</string>
+    <string name="action_build_apk">Build APK</string>
+    <string name="action_theme_settings">Theme Studio</string>
+    <string name="action_replace_texture">Replace Texture</string>
+    <string name="action_pick_photo">Pick from Photos</string>
+    <string name="action_pick_file">Pick Image File</string>
+    <string name="action_revert_texture">Revert Original</string>
+    <string name="action_export_single">Save PNG</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="action_close">Close</string>
+    <string name="action_reset_theme">Reset to Apex Red</string>
+    <string name="action_apply_color">Apply Custom Color</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Empty State -->
+    <string name="empty_title">Ready to Mod Unity Assets</string>
+    <string name="empty_subtitle">Import any Unity Android .apk, .assets, .unity3d, or .bundle file to scan, decode textures to PNG, swap assets like skyboxes or skins, and rebuild a signed APK.</string>
+    <string name="empty_feature_scan">Deep Scan</string>
+    <string name="empty_feature_scan_desc">Parses Unity SerializedFiles, UnityFS bundles, .resS streams &amp; APK drawables</string>
+    <string name="empty_feature_replace">Swap &amp; Preview</string>
+    <string name="empty_feature_replace_desc">Replace any texture with live before/after comparison and auto-resize</string>
+    <string name="empty_feature_rebuild">Rebuild &amp; Export</string>
+    <string name="empty_feature_rebuild_desc">Pack modified textures back into a signed APK or export all PNGs to a folder</string>
+
+    <!-- Filters & Search -->
+    <string name="search_placeholder">Search textures (e.g. sky, ui, hero)…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_modified">Modified</string>
+    <string name="filter_unity">Unity Assets</string>
+    <string name="filter_apk">APK Images</string>
+    <string name="filter_sky_env">Sky &amp; Env</string>
+    <string name="no_filter_matches">No textures match your filter</string>
+    <string name="no_filter_matches_hint">Try a different search keyword or switch category filter.</string>
+
+    <!-- Inspector -->
+    <string name="inspector_title">Texture Inspector</string>
+    <string name="inspector_modified_badge">MODIFIED</string>
+    <string name="inspector_original_badge">ORIGINAL</string>
+    <string name="inspector_match_dimensions">Match original dimensions</string>
+    <string name="inspector_match_dimensions_desc">Automatically scale replacement image to match Unity texture resolution</string>
+    <string name="inspector_meta_name">Asset Name</string>
+    <string name="inspector_meta_container">Container</string>
+    <string name="inspector_meta_format">Texture Format</string>
+    <string name="inspector_meta_resolution">Resolution</string>
+    <string name="inspector_meta_source">Source Type</string>
+    <string name="inspector_meta_path_id">Unity Path ID</string>
+    <string name="inspector_compare_original">Original</string>
+    <string name="inspector_compare_replaced">Replaced</string>
+
+    <!-- Theme Studio -->
+    <string name="theme_studio_title">Theme &amp; Accent Studio</string>
+    <string name="theme_studio_subtitle">Customize your ApexMods interface accent color</string>
+    <string name="theme_presets_label">Signature Presets</string>
+    <string name="theme_custom_label">Custom Color Mixer</string>
+    <string name="theme_hex_label">Hex Code</string>
+    <string name="theme_hue_label">Hue</string>
+    <string name="theme_saturation_label">Saturation</string>
+    <string name="theme_brightness_label">Brightness</string>
+    <string name="theme_about_title">ApexTex by ApexMods</string>
+    <string name="theme_about_desc">Built for Unity Android texture extraction, PNG conversion, asset replacement, and APK repacking.</string>
+
+    <!-- Progress & Status -->
+    <string name="progress_scanning">Scanning Unity Package…</string>
+    <string name="progress_exporting">Exporting PNG Textures…</string>
+    <string name="progress_building">Building Modified APK…</string>
+    <string name="status_loaded_summary">%1$d textures found • %2$d modified</string>
+    <string name="status_export_complete">Exported %1$d PNG textures successfully.</string>
+    <string name="status_build_complete">Rebuilt &amp; signed APK saved successfully (%1$d modified).</string>
+    <string name="status_single_export_complete">Saved %1$s.png</string>
+</resources>
